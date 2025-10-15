@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp-style Chat</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="chat-page">
+    <div class="chat-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <div class="user-profile">
+                    <div class="user-avatar" id="current-user-avatar"></div>
+                    <div class="user-info">
+                        <div class="username" id="current-username"></div>
+                        <div class="user-status online">Online</div>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button id="admin-btn" class="icon-btn" title="Admin Dashboard">⚙️</button>
+                    <button id="logout-btn" class="icon-btn" title="Logout">🚪</button>
+                </div>
+            </div>
+
+            <div class="search-container">
+                <input type="text" id="user-search" placeholder="Search users...">
+            </div>
+
+            <div class="users-list" id="users-list">
+                <!-- Users will be loaded here -->
+            </div>
+        </div>
+
+        <!-- Main Chat Area -->
+        <div class="chat-area">
+            <div id="welcome-screen" class="welcome-screen">
+                <div class="welcome-content">
+                    <div class="welcome-icon">💬</div>
+                    <h2>WhatsApp-style Messaging</h2>
+                    <p>Select a conversation from the sidebar to start chatting</p>
+                    <div class="features-list">
+                        <div class="feature">✅ Real-time messaging</div>
+                        <div class="feature">✅ Online status</div>
+                        <div class="feature">✅ Read receipts</div>
+                        <div class="feature">✅ Secure authentication</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="active-chat" class="active-chat hidden">
+                <div class="chat-header">
+                    <div class="chat-user-info">
+                        <div class="user-avatar" id="chat-user-avatar"></div>
+                        <div class="user-details">
+                            <div class="username" id="chat-username"></div>
+                            <div class="user-status" id="chat-user-status"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="messages-container" id="messages-container">
+                    <!-- Messages will be loaded here -->
+                </div>
+
+                <div class="message-input-container">
+                    <input type="text" id="message-input" placeholder="Type a message..." maxlength="1000">
+                    <button id="send-btn" class="btn btn-primary">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

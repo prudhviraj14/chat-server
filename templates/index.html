@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp-like Chat - Login</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="app-logo">
+                <div class="logo-icon">💬</div>
+                <h1>WhatsApp-style Chat</h1>
+                <p>Secure real-time messaging</p>
+            </div>
+            
+            <div class="tab-container">
+                <button class="tab-button active" onclick="switchTab('login')">Login</button>
+                <button class="tab-button" onclick="switchTab('register')">Register</button>
+            </div>
+
+            <div id="login-tab" class="tab-content active">
+                <form id="login-form">
+                    <div class="input-group">
+                        <input type="text" id="login-username" placeholder="Username" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="login-password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Login</button>
+                </form>
+                <div class="demo-info">
+                    <p><strong>Demo Admin:</strong> admin / admin123</p>
+                </div>
+            </div>
+
+            <div id="register-tab" class="tab-content">
+                <form id="register-form">
+                    <div class="input-group">
+                        <input type="text" id="register-username" placeholder="Choose username" minlength="3" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="register-password" placeholder="Choose password" minlength="6" required>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="register-admin">
+                        <label for="register-admin">Register as Admin</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+                </form>
+            </div>
+
+            <div id="auth-message" class="message hidden"></div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
